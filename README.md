@@ -1,5 +1,3 @@
-# hills-recollection-unlocker
-《希尔丝大冒险》ED2、ED3、ED5回想解锁非官方玩家补丁
 # HILLS Recollection Unlocker
 
 《希尔丝大冒险》ED2、ED3、ED5 回想解锁非官方玩家补丁。
@@ -42,4 +40,4 @@
 
 项目不包含游戏原始或修改后的完整数据文件，使用者需要自行购买并安装正版游戏。
 
-制作、发布与实机测试：Y1min3（Steam昵称：y1m）
+制作、发布与实机测试：Y1min3（Steam 昵称：y1m）
