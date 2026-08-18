@@ -1,6 +1,7 @@
 # HILLS Recollection Unlocker
 
 《希尔丝大冒险》ED2、ED3、ED5 回想解锁非官方玩家补丁。
+⚠️ 已停止维护 / Archived / 不兼容当前游戏版本
 
 ## 功能
 
